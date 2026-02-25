@@ -9,6 +9,22 @@ A built-in skill for tracking personal income, expenses, categories, and budgeti
 - **Search & Filter**: Search transactions by keyword, date range, or category.
 - **Manage Data**: Update or delete transactions and categories.
 
+## Installation
+
+You can easily install this skill to your OpenClaw agent using the installation scripts provided in the root of the repository. The scripts will automatically run `npm install` for you.
+
+**Windows:**
+```cmd
+..\install-skill.cmd personal-finance
+```
+
+**Linux / macOS:**
+```bash
+../install-skill.sh personal-finance
+```
+
+Or, manually copy this `personal-finance` folder into your `~/.openclaw/skills/` directory.
+
 ## Commands
 
 All commands are run using `npx tsx index.ts <command> [arguments...]` from the `personal-finance` directory.

@@ -2,6 +2,27 @@
 
 A repository of custom skills designed to extend the capabilities of the OpenClaw agent.
 
+## Installation
+
+To install a skill into your OpenClaw agent's directory (`~/.openclaw/skills/`), use the provided installation scripts. The scripts will automatically install any necessary `npm` dependencies if a `package.json` file is present in the skill's folder.
+
+**Windows:**
+Run the `install-skill.cmd` script and follow the prompt, or pass the skill name directly:
+```cmd
+install-skill.cmd personal-finance
+```
+*(You can also use the `install-skill.ps1` script if you prefer working within PowerShell).*
+
+**Linux / macOS:**
+Run the `install-skill.sh` script:
+```bash
+./install-skill.sh personal-finance
+```
+*(Make sure the script is executable: `chmod +x install-skill.sh`)*
+
+**Manual Installation:**
+Copy the desired skill folder directly to your `~/.openclaw/skills/` or `<workspace>/.openclaw/skills/` directory.
+
 ## Available Skills
 
 ### 💰 Personal Finance
