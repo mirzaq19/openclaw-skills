@@ -1,6 +1,10 @@
 ---
 name: Personal Finance Manager
 description: A built-in skill for tracking personal income, expenses, categories, and budgeting within a local SQLite database. Uses a single TypeScript CLI tool for all operations.
+metadata:
+  openclaw:
+    requires:
+      bins: ["npx"]
 ---
 
 # Personal Finance Manager Skill
